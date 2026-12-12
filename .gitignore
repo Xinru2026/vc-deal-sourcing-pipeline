@@ -1,4 +1,26 @@
-﻿*.docx
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data and generated outputs
+data/
+reports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Existing personal documents / screenshots
+*.docx
 *.xlsx
 *.png
 *.pdf
